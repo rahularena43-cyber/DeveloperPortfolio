@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1272 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+/F2 15 Tf (CSE103 Capstone Report: Beginner Developer Ecosystem Portfolio) Tj /F1 11 Tf T*
+(Student Name: Rahul | Roll Number: 2601840013) Tj T*
+(Repository: https://github.com/rahularena43-cyber/DeveloperPortfolio) Tj T*
+T* /F2 12 Tf (Q1 \(CO1\) - Computer System Exploration & Binary Representation) Tj /F1 11 Tf T*
+(- Generated hardware/OS report in Linux/system_profile.md with binary conversions.) Tj T*
+(- Recorded system commands \(ls, ps, df, free\) in Linux/commands_output.txt.) Tj T*
+T* /F2 12 Tf (Q2 \(CO2\) - Linux Environment & Shell Scripting) Tj /F1 11 Tf T*
+(- Authored and executed ShellScripts/system_health.sh and ShellScripts/log_analyzer.sh.) Tj T*
+(- Automated compressed .tar.gz backups and system health audit logging.) Tj T*
+T* /F2 12 Tf (Q3 \(CO3\) - GitHub Collaboration & API Interaction) Tj /F1 11 Tf T*
+(- Built API/fetch_github.py to query GitHub REST API and parse JSON responses.) Tj T*
+(- Saved raw JSON payloads and generated API/api_summary.md.) Tj T*
+T* /F2 12 Tf (Q4 \(CO4\) - Developer Portfolio & Career Roadmap) Tj /F1 11 Tf T*
+(- Created Portfolio/Rahul_Resume.pdf, Portfolio/learning_roadmap.md, and README.md.) Tj T*
+(- Hosted complete project publicly on GitHub under DeveloperPortfolio.) Tj T*
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1720
+%%EOF
